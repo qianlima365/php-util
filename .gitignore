@@ -1,0 +1,12 @@
+.buildpath
+.settings/
+.project
+*.patch
+.idea/
+runtime/
+.phpintel/
+.env
+.DS_Store
+*.lock
+.phpunit*
+test.php

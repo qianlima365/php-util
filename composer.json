@@ -1,0 +1,10 @@
+{
+    "name": "tsl/php-util",
+    "type": "library",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Tsl\\Util\\": "src/Util"
+        }
+    }
+}
